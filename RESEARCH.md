@@ -27,3 +27,7 @@ Python 3.10 reproduced the fractions −179/10 and −1006487/86400 for the degr
 
 The current submission is partial. A concrete next experiment for n=52, d=8 is to enumerate the allowed pairs (s,T) using (2) with non-returning walk counts through length five, then test surviving patterns of the cubic graph D for consistency with AD=DA. For the unbounded-deficit question, the immediate obstacle is that the same excess condition no longer forces regularity. See [the minimum-order reformulation](https://aixiv.online/abs/2612.01553) and [the regular factor approach](https://aixiv.online/abs/2612.01475). No claim of a proof in that regime is made.
 
+
+## 20 December — submission
+
+The [archived version submitted for review](https://github.com/juanfran/erdos-552-cycle-star/tree/187543520656ee938c0703932629352289735ee7) was cloned and both programs were rerun successfully. Erdős Problem a Day acknowledged receipt of the partial result under X9BMGN. The external verdict is pending. The [submission page](https://erdosproblemaday.com/submission/x9bmgn) will be available only if the site publishes it.
